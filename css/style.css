@@ -81,7 +81,7 @@ table{border-collapse:collapse;width:100%;align-self:start}th{text-align:left;fo
 details::details-content{height:0;overflow:clip;transition:height .3s var(--out),content-visibility .3s allow-discrete}details[open]::details-content{height:auto}:root{interpolate-size:allow-keywords}
 /* край: клей */
 footer{background:var(--clay);border-top:5px solid var(--line);padding-block:clamp(60px,8vw,110px) calc(34px + env(safe-area-inset-bottom))}.ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:30px}.big{font-size:clamp(2rem,4vw,3.2rem);font-weight:700;letter-spacing:-.02em;line-height:1.05}address{font-style:normal;display:grid;gap:4px;font-size:1.1875rem}
-.word{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24.4vw;line-height:.74;letter-spacing:-.02em;margin:clamp(44px,6vw,90px) 0 clamp(30px,4vw,54px);white-space:nowrap}.word img{width:.76em;height:.76em;margin-inline:.015em .035em}@media(min-width:1360px){.word{font-size:332px}}
+.word{pointer-events:none;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24.4vw;line-height:.74;letter-spacing:-.02em;margin:clamp(44px,6vw,90px) 0 clamp(30px,4vw,54px);white-space:nowrap}.word img{width:.76em;height:.76em;margin-inline:.015em .035em}@media(min-width:1360px){.word{font-size:332px}}
 .demo{font-size:1rem;max-width:60rem}
 /* моите резервации */
 dialog{border:0;padding:0;color:var(--ink);background:var(--paper);width:min(560px,100%);max-width:none;height:100dvh;max-height:none;margin:0 0 0 auto;padding:30px clamp(22px,4vw,40px);overflow:auto;overscroll-behavior:contain;transform:translateX(100%);transition:transform .38s cubic-bezier(.32,.72,0,1),display .38s allow-discrete,overlay .38s allow-discrete}dialog[open]{transform:none}@starting-style{dialog[open]{transform:translateX(100%)}}
@@ -116,3 +116,5 @@ dialog::backdrop{background:#04080799;opacity:0;transition:opacity .3s,display .
 .end p{text-wrap:balance}
 @media(max-width:940px) and (orientation:portrait){.calm .hero{justify-content:flex-end}}
 @media(min-width:941px) and (max-width:1240px){.me{font-size:.75rem;line-height:1.15;white-space:normal;text-align:center}}
+html{overflow-x:clip}/* Safari: само на body не стига, пръстът мести страницата */
+@media(orientation:landscape) and (max-height:520px){:root{--pad:max(22px,env(safe-area-inset-left),env(safe-area-inset-right))}}/* камерата на легнал iPhone */
