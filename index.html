@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>СЕТБОЛ | Тенис клуб в Пловдив</title>
+<meta name="description" content="Четири тенис корта в Пловдив: твърди, клей и зала. Виж свободните часове и запази корт за половин минута.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070d0b">
+<meta name="color-scheme" content="only light">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/jost-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/start-wide.webp" as="image" media="(min-aspect-ratio: 3/4)">
+<link rel="preload" href="img/start-tall.webp" as="image" media="(max-aspect-ratio: 3/4)">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#d7ee3d"/><path d="M4.4 4.1c4.6 3.3 4.9 12.3 0 15.8M19.6 4.1c-4.6 3.3-4.9 12.3 0 15.8" fill="none" stroke="#fff" stroke-width="1.7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8.5h16M4 15.5h16"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+</defs></svg>
+<a class="skip" href="#kortove" data-t="skip"></a>
+<div class="tint" aria-hidden="true"></div>
+<header id="top"><a class="logo" href="#stage" id="logo"><span aria-hidden="true">СЕТБ<svg><use href="#ball"/></svg>Л</span></a><nav id="nav"></nav><div class="tools"><button id="lang" class="tx"></button><button id="mineB" class="tx"><span class="lg" data-t="mine"></span><span class="s" data-t="mineS"></span><b id="mineN" hidden></b></button><button id="menuB" class="tx ico" popovertarget="menu"><svg class="ic"><use href="#i-menu"/></svg></button></div></header>
+<div id="menu" popover></div>
+<main id="main">
+<section id="stage"><div class="pin">
+ <div class="film" id="film"><video id="vid" muted playsinline preload="auto" aria-hidden="true" tabindex="-1" disablepictureinpicture></video><video id="ral" muted playsinline loop preload="auto" aria-hidden="true" tabindex="-1" disablepictureinpicture></video></div>
+ <h1 class="sr" data-t="h1"></h1>
+ <div class="hero" id="hero"><p data-t="lead"></p><a class="cta" href="#grafik"><span data-t="cta"></span></a></div>
+ <div class="end" id="end"><h2 data-t="endH"></h2><p id="endP"></p><div class="row"><button class="cta" id="endA"><span data-t="endA"></span></button><a class="ghost" href="#grafik" data-t="endB"></a></div></div>
+</div></section>
+<section id="kortove"><div class="wrap"><div class="head"><h2 data-t="kH"></h2><p data-t="kP"></p></div><div class="seg" id="filt" role="radiogroup"></div><div class="courts" id="courts"></div></div></section>
+<section id="grafik"><div class="wrap"><div class="head"><h2 data-t="gH"></h2><p data-t="gP"></p></div>
+ <div class="ctl"><div class="days" id="days" role="radiogroup"></div><div class="seg" id="dur" role="radiogroup"></div><div class="seg" id="part" role="radiogroup"></div></div>
+ <div class="gridW"><div class="grid" id="grid" role="group"></div></div>
+ <p class="leg" id="leg"></p>
+ <div class="tick" id="tick" aria-live="polite"></div>
+</div></section>
+<section id="ceni"><div class="wrap two"><div class="head"><h2 data-t="cH"></h2><p data-t="cP"></p><dl id="ex"></dl></div><table id="price"></table></div></section>
+<section id="vecher"><div class="wrap"><div class="tx1"><h2 id="tH"></h2><p id="tP"></p><button class="cta" id="tB"><span></span></button></div><img class="rk" src="img/raketa.webp" alt="" loading="lazy" width="507" height="1011"></div></section>
+<section id="vaprosi"><div class="wrap two"><div class="head"><h2 data-t="fH"></h2></div><div id="faq"></div></div></section>
+</main>
+<footer><div class="wrap"><div class="ft"><p class="big" data-t="oH"></p><address><span data-t="addr"></span><span data-t="hours"></span><a id="mail"></a></address></div><div class="word" aria-hidden="true"><span>СЕТБ</span><img src="img/topka.webp" alt="" loading="lazy" width="640" height="640"><span>Л</span></div><p class="demo" data-t="demo"></p></div></footer>
+<dialog id="mineD" aria-labelledby="mH"><button class="x" data-x><svg class="ic"><use href="#i-x"/></svg></button><div id="mineL"></div></dialog>
+<script type="module" src="js/app.js?v=2"></script>
+</body></html>
