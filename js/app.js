@@ -4,6 +4,7 @@ const $=i=>document.getElementById(i),$$=(s,r=document)=>[...r.querySelectorAll(
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k){try{return JSON.parse(localStorage.getItem('setbol-'+k))}catch{return null}},set(k,v){try{localStorage.setItem('setbol-'+k,JSON.stringify(v))}catch{}}};
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,small=matchMedia('(max-width:940px),(pointer:coarse) and (max-width:1180px)'),tall=matchMedia('(max-aspect-ratio:3/4)');
+{const u=new URL(location.href),w=u.searchParams.get('lang');if(w==='en'||w==='bg'){store.set('lang',w);u.searchParams.delete('lang');history.replaceState(null,'',u)}}   // ?lang=en отваря направо английския
 let lang=store.get('lang')==='en'?'en':'bg',t=TXT[lang],mine=store.get('mine');if(!Array.isArray(mine))mine=[];
 const KC={g:'g',b:'b_',k:'k_',h:'h_'},ic=n=>`<svg class="ic" aria-hidden="true"><use href="#${n}"/></svg>`,bl='<svg aria-hidden="true"><use href="#ball"/></svg>';
 // ---------- дати и часове
